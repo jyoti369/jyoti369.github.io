@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>debojyoti: small tools about why apps break</title>
+<meta name="description" content="backend dev, did payments at juspay and some time at red hat. small tools on retries, cold starts and a few silly games.">
+<meta property="og:title" content="debojyoti: small tools about why apps break">
+<meta property="og:description" content="backend dev, did payments at juspay and some time at red hat. small tools on retries, cold starts and a few silly games.">
+<meta property="og:url" content="https://jyoti369.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@debojyoti_0_o">
+<meta name="twitter:title" content="debojyoti: small tools about why apps break">
+<meta name="twitter:description" content="backend dev, did payments at juspay and some time at red hat. small tools on retries, cold starts and a few silly games.">
+<meta name="theme-color" content="#0d1117">
+<style>
+:root { --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #e6edf3; --muted: #8b949e; --blue: #58a6ff; color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 16px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; overflow-wrap: anywhere; }
+main { max-width: 640px; margin: 0 auto; padding: 2rem 1rem 1rem; display: grid; gap: .8rem; }
+header { margin-bottom: .8rem; }
+header h1 { font-size: 1.6rem; }
+header p { color: var(--muted); margin-top: .3rem; }
+a.card { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; color: var(--text); text-decoration: none; }
+a.card:hover, a.card:focus-visible { border-color: var(--blue); }
+.card h2 { font-size: 1.05rem; color: var(--blue); }
+.card p { color: var(--muted); font-size: .95rem; margin-top: .2rem; }
+.card span { font-size: .8rem; color: var(--muted); }
+footer { text-align: center; padding: 1.5rem 1rem 2rem; color: var(--muted); font-size: .9rem; }
+footer a { color: var(--blue); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>debojyoti</h1>
+  <p>i write backend code, did payments at juspay and some time at red hat. mostly i poke at why apps break or scale, and sometimes i build small toys about it.</p>
+</header>
+<a class="card" href="https://jyoti369.github.io/retry-math/"><h2>retry math</h2><p>3 retries at 3 layers and your db sees 64 hits from one tap, type yours in.</p><span>jyoti369.github.io/retry-math</span></a>
+<a class="card" href="https://jyoti369.github.io/cold-start-sim/"><h2>cold start sim</h2><p>pick a runtime, serverless or k8s, and watch p50, p95 and p99 over the first 100 requests.</p><span>jyoti369.github.io/cold-start-sim</span></a>
+<a class="card" href="https://jyoti369.github.io/salary-day/"><h2>salary day</h2><p>salary lands, then tds, gst and school fees grab at it, you slap hands away and keep what you can.</p><span>jyoti369.github.io/salary-day</span></a>
+<a class="card" href="https://jyoti369.github.io/draw-india/"><h2>draw india</h2><p>one stroke, the whole map of india, and it scores how close you got.</p><span>jyoti369.github.io/draw-india</span></a>
+<a class="card" href="https://jyoti369.github.io/shaadi-survival/"><h2>shaadi survival</h2><p>relatives at a wedding, the usual questions, 4 seconds to pick the right dodge.</p><span>jyoti369.github.io/shaadi-survival</span></a>
+</main>
+<footer>
+  <a href="https://x.com/debojyoti_0_o" rel="noopener">follow on x</a> · <a href="https://github.com/jyoti369" rel="noopener">github</a>
+</footer>
+<script>
+// same abacus counter as the tools; hit only on the live site, nothing shown
+if (/github\.io$/.test(location.hostname) && !navigator.webdriver) fetch('https://abacus.jasoncameron.dev/hit/jyoti369-hub/visits').catch(() => {});
+</script>
+</body>
+</html>
